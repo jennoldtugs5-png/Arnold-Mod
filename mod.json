@@ -1,0 +1,12 @@
+
+{
+  "geode": "v6.1.0",
+  "gd": {
+    "android": "2.2091"
+  },
+  "id": "arnold.tugas.arnold-mod",
+  "name": "Arnold Mod",
+  "version": "1.0.0",
+  "developer": "Arnold",
+  "description": "Arnold Mod - blue and purple performance overlay."
+}
